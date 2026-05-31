@@ -10,3 +10,4 @@ release/
 
 # Test files
 tests/
+hooks.dll
